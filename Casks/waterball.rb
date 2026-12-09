@@ -1,6 +1,6 @@
 cask "waterball" do
-  version "0.1.13"
-  sha256 "e75de493c463b4d70a5985b6301cfd317dc4a3e35af8e71f522ae7f77435a8e1"
+  version "0.1.14"
+  sha256 "5732c0c126f97d49390e037652d73a61c4670ba6a5a8bc2b0331ae2f039b6b46"
 
   url "https://github.com/cerebellum92/waterball/releases/download/v#{version}/Waterball_v#{version}_macOS.dmg"
   name "Waterball"
